@@ -1,5 +1,5 @@
 ## Read Class 3
-[What is the BIOS and CMOS] https://www.learncomputerscienceonline.com/bios/
+[What is the BIOS and CMOS](https://www.learncomputerscienceonline.com/bios/)
 ***
 ### 1.What is the BIOS?
 - The BIOS helps your computer start up and talk to all the different parts, it tells the computer everything that needs to do to work properly.
