@@ -1,4 +1,3 @@
-## Read Class 1
 [China’s Spy Chip](https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies)
 ***
 ### 1. How is a hardware hack different than a software hack? 
