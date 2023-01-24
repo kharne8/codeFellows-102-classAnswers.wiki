@@ -6,7 +6,7 @@
 ### 2. What are the two ways for spies to alter a computer’s hardware? 
 - 2 ways spies can alter computer hardware are: 
 > * Physical tampering: This involves physically accessing the computer and making changes to its components 
-* Remote manipulation: This involves remotely accessing a computer and making changes to its firmware or BIO 
+> * Remote manipulation: This involves remotely accessing a computer and making changes to its firmware or BIO 
 
 ### 3. Explain how the hack worked. 
 - The chinese hackers infiltrated chips during the manufacturing process into servers used by american companies and gave them back door access to them 
