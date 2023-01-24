@@ -9,13 +9,14 @@
   are working together properly.
 * Then the onboard computer takes over and tells most part in the car how to and when to work properly. The onboard computer it's like the operating 
   system. 
-* And the steering wheel and pedal are like the keyboard and mouse. 
+* And the steering wheel and pedals are like the keyboard and mouse. 
 
 ### 3.What is the “Power On Self Test”?
-> 
+- The Power On Self Test(POST) is a series of tests that a computer performs when it is first turned on, before the operating system is loaded. It check   
+  for parts of the computer to make sure are there, working properly and to make sure there are new parts installed.
 
 ### 4.What is the CMOS?
-> 
+- The CMOS is a type of memory chip that embedded on the motherboard and stores the computer's BIOS settings, such as the date, time, and system configuration, which is powered by a small battery(generally a CR2032) on the motherboard.
 
-## 5.What is the CMOS battery?
-> 
+### 5.What is the CMOS battery?
+- The CMOS battery fufills its purpose when the computer is turned off, the battery keeps the CMOS memory powered, so the settings are not lost, even when the computer is unplugged or the main power is off.
