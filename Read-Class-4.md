@@ -8,7 +8,7 @@
 = Some of the reasons one would Stability, Support, Compatibilty and Security.
 
 ### 3.What is the Ubuntu GNOME Shell?
-- GNOME Shell is a user interface for the GNOME desktop environment.
+- GNOME Shell is a graphical user interface for the GNOME desktop environment.
 
 ### 4.How do I install software from the command line?
 - The steps to install from command are: 
