@@ -1,4 +1,3 @@
-## Read Class 3
 [What is the BIOS and CMOS](https://www.learncomputerscienceonline.com/bios/)
 ***
 ### 1.What is the BIOS?
