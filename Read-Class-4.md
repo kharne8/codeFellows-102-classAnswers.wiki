@@ -13,6 +13,6 @@
 ### 4.How do I install software from the command line?
 - The steps to install from command are: 
 > - Open terminal from the the start manu or press Ctrl + Alt + T
-> - Update the package lists using the the command "(**sudo apt update**)"
-> - Search for the package needed using the the command "(**apt search package_name**)"
+> - Update the package lists using the the command "**_sudo apt update_**"
+> - Search for the package needed using the the command "**apt search package_name**"
 > 
