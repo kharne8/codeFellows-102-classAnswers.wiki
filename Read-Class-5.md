@@ -1,7 +1,7 @@
 [Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 ***
 ### 1.Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today, when we have graphical interfaces?
-- *Shell* is allows users to interact with the operating system using text commands. It interprets and executes command inputs.
+- **_Shell_** is allows users to interact with the operating system using text commands. It interprets and executes command inputs.
 - *Terminal* is an interface that allows users to interact with the operating system and is typically accessed through a shell.
 - *CLI* stands for Command Line Interface, which is a interface that allows users to interact with the computer by typing commands into a terminal or 
   shell.
