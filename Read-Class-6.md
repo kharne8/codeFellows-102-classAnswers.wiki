@@ -22,9 +22,10 @@ Fascinating history: What one home router can do - [The WRT54GL](https://arstech
 > **_Bill Gates in 1999: “Why don't you just call this a router?_**
 
 ### 7.What happened when Cisco replaced the Linux-based firmware with the VxWorks platform?
-
+- Cisco replaced the Linux-based firmware of WRT54G router with VxWorks in 2003, it was met with negative feedback from open-source community as Linux firmware was more flexible and customizable. The VxWorks firmware was considered restrictive and caused many users to switch to alternative routers that still used Linux.
 
 ### 8.Why doesn’t the WRT54GL model need to be modified to abide by the new FCC rules?
-
+- The WRT54GL model of the router is considered a legacy product and is no longer being actively produced or sold. This means that it is not subject to the same regulations as newer devices.
 
 ### 9.Does the WRT54GL model still get updates from Linksys?
+- The WRT54GL model is no longer receiving updates from Linksys however because  of it's open-source firmware and hacker-friendly nature, third-party firmware such as DD-WRT, OpenWRT, and Tomato
