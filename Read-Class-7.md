@@ -13,6 +13,7 @@
 > **_SSH can also use a password-based authentication method, in which the client sends the password to the server for verification_**
 
 ### 4.How is the data kept safe when transmitted between the SSH client and server?
-
+- SSH connection uses a combination of encryption, authentication, and key exchange that ensures the data is secure and only accessible by the intended parties.
 
 ### 5.What is SFTP?
+- SFTP is a secure and more advanced version of FTP, that allows you to transfer files between computers securely over a network using the SSH protocol.
