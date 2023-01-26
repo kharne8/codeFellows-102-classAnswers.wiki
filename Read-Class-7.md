@@ -10,7 +10,7 @@
 - First the client initiates a connection to the server and sends a public key for authentication. 
 - The server checks the public key against its own list of authorized keys and sends back an encrypted session key.
 -  The client decrypts the session key using its own private key and uses the session key to encrypt all communications with the server for the session.
-- *SSH can also use a password-based authentication method, in which the client sends the password to the server for verification*
+> **_SSH can also use a password-based authentication method, in which the client sends the password to the server for verification_**
 
 ### 4.How is the data kept safe when transmitted between the SSH client and server?
 
