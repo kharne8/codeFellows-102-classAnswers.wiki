@@ -17,5 +17,13 @@
 - The command to move files **_move [file name] [destination directory]_** or **_mv [file name] [destination directory]_** on mac
 
 ### 3.What are relative and absolute paths? What is special about starting with a ~ (tilde) or a ‘/’ character in the path?
+- Relative paths are paths that are relative to the current working directory, while absolute paths are the full path from the root directory to the file 
+  or directory.
+- A tilde "~" character at the start of a path is a shortcut to represent the home directory of the current user on Mac and Linux.
+- The forward slash "/" at the start of a path represents the root directory of the file system which is the top-most directory in the file hierarchy.
 
 ### 4.Explain what Linux is, using anything except English.
+- Linux is like a kitchen in a house, it is the backbone of the system where everything comes together. Just like a kitchen has various appliances and 
+  tools such as a stove, refrigerator, and utensils, Linux has various programs and utilities that work together to perform different tasks. Just like a 
+  kitchen, Linux is open to customization, you can install new appliances or change the layout to fit your needs. And just like a kitchen, Linux is the  
+  of a lot of servers, supercomputers, and devices, it is the foundation of the system that makes it stable, secure and efficient.
