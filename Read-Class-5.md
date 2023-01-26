@@ -25,5 +25,4 @@
 ### 4.Explain what Linux is, using anything except English.
 - Linux is like a kitchen in a house, it is the backbone of the system where everything comes together. Just like a kitchen has various appliances and 
   tools such as a stove, refrigerator, and utensils, Linux has various programs and utilities that work together to perform different tasks. Just like a 
-  kitchen, Linux is open to customization, you can install new appliances or change the layout to fit your needs. And just like a kitchen, Linux is the  
-  of a lot of servers, supercomputers, and devices, it is the foundation of the system that makes it stable, secure and efficient.
+  kitchen, Linux is open to customization, you can install new appliances or change the layout to fit your needs. And just like a kitchen, Linux is the of a lot of servers, supercomputers, and devices, it is the foundation of the system that makes it stable, secure and efficient.
