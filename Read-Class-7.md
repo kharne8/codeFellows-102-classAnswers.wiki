@@ -1,4 +1,4 @@
-[SSH Protocol](https://www.ssh.com/ssh/protocol/)
+[SSH Protocol](https://www.ssh.com/ssh/protocol/) && [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 ***
 
 ### 1.What is the Secure Shell (SSH) Protocol?
@@ -17,3 +17,14 @@
 
 ### 5.What is SFTP?
 - SFTP is a secure and more advanced version of FTP, that allows you to transfer files between computers securely over a network using the SSH protocol.
+
+***
+
+### 1.What is Windows Remote Desktop Connection?
+- Windows Remote Desktop Connection is a feature in Windows that allows users to remotely connect to and control another computer over a network. It enables to access all files, programs and network resources on the remote computer, as well as use its monitor, keyboard, and mouse.
+
+### 2.What is RDP?
+- RDP stands for Remote Desktop Protocol, it is a proprietary protocol developed by Microsoft that provides a user with a graphical interface to connect to another computer over a network connection.
+
+### 3.What is the RDP port number?
+-The default port number for RDP is TCP port 3389. This port is used for the initial connection to the remote computer, and it is also used for the actual remote desktop session.
