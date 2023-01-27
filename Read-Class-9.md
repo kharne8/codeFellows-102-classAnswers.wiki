@@ -10,7 +10,7 @@
 - Some of the most common prompt could be **_dir_**, **_cd_**, **_mkdir_**, **_copy_**. **_move_** and **_ipconfig_**
 
 ### 4.What is Windows Power Shell?
-- Windows PowerShell is a command line shell and scripting language that allows users to automate tasks and manage Windows systems more better.
+- Windows PowerShell is a command line shell and scripting language that allows users to automate tasks and manage Windows systems ***more better***.
 
 ### 5.What is Windows Terminal?
 - Windows Terminal has replaced Command Prompt in Windows 11. Enables the user to do Command Prompt and PowerShell within the same tool.
